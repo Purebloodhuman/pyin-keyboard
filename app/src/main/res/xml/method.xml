@@ -1,0 +1,3 @@
+<input-method xmlns:android="http://schemas.android.com/apk/res/android" android:settingsActivity="org.pyin.keyboard.StudioActivity">
+    <subtype android:label="@string/languages" android:imeSubtypeMode="keyboard" android:languageTag="my-MM" android:imeSubtypeLocale="my_MM" android:isAsciiCapable="true"/>
+</input-method>

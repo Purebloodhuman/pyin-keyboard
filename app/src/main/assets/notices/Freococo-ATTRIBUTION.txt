@@ -1,0 +1,11 @@
+Burmese speech model by Freococo, exported to ONNX by thura2.
+https://huggingface.co/freococo/myanmar_asr
+https://huggingface.co/thura2/freococo-myanmar-asr-onnx/tree/e5041e673745d9fcd62872710820c22d8ccb9307
+
+This app bundles the original pinned ONNX export and the vocabulary supplied by MBoard.
+See Model-LICENSE.txt for the Apache License 2.0 terms.
+
+Optional Burmese-to-English translation uses Freococo's MyanmarTranslator 210M Pro.
+https://huggingface.co/freococo/MyanmarTranslator-210M-Pro/tree/a54829110fb5e663fadd427c13270fde8636060c
+The Android runtime port is based on the MBoard and MSpeech native decoders.
+See Model-LICENSE.txt, MSpeech-LICENSE.txt, and SentencePiece-LICENSE.txt.
