@@ -1,5 +1,7 @@
 plugins { id 'com.android.application' }
 
+def targetAbi = providers.gradleProperty('pyinAbi').getOrNull()
+
 android {
     enableKotlin = true
     namespace 'org.pyin.keyboard'
@@ -17,6 +19,9 @@ android {
         targetSdk 36
         versionCode 13
         versionName '0.1.1'
+        if (targetAbi != null) {
+            ndk { abiFilters.add(targetAbi) }
+        }
         externalNativeBuild {
             cmake { targets 'pyin_translation' }
         }
@@ -26,7 +31,6 @@ android {
         sourceCompatibility JavaVersion.VERSION_17
         targetCompatibility JavaVersion.VERSION_17
     }
-    androidResources { noCompress += 'onnx' }
 }
 dependencies {
     implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.24.2'

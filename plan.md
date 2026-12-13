@@ -67,5 +67,6 @@ Add an explicit one-time download for the Freococo Burmese-to-English model with
 - Run the same typing sequences, audio clips and translation samples against the pinned reference and Android. Record device, Android version, expected result and actual result for each mismatch.
 - Exercise a native editor, browser text area and messaging app on an emulator and a physical phone. Cover selection changes, rotation, process recreation, narrow and landscape layouts, large text and TalkBack labels.
 - Include model, runtime, dictionary and emoji attributions for the assets actually shipped. Confirm that first-launch typing and dictation work offline, and that downloaded translation continues working after a restart. [Upstream notices](https://github.com/eimg/mboard/blob/9b5745e8f91a2c7ffde28f2b8ce892c7a022c773/THIRD_PARTY_NOTICES.md)
+- Run `powershell -File scripts/build-release-apks.ps1` to create one APK per CPU architecture under `app/build/release-apks/v<version>/`. Use the existing Android signing key so users can install updates over previous builds. Attach the APKs to the GitHub release and list ARM64 first for most phones.
 
 The first review deliverable is a debug APK plus the composition and dictation test results from stages 1 and 2. Later stages each add a separately testable capability to the same app.
